@@ -12,6 +12,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://ai-interviewer-zeta-lyart.vercel.app",
         "http://localhost:3000",
         "http://localhost:5173"
     ],
